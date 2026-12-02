@@ -1,1 +1,246 @@
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+    background-color: #eaeaea;
+    font-size: 16px;
+}
 
+/* Головна секція */
+.section-main {
+    background-color: #556b2f;
+    padding-top: 40px;
+    padding-bottom: 120px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section-main-logo {
+    width: 160px;
+}
+
+.section-main-title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #fff;
+    font-family: 'Lora', serif;
+    font-size: 55px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.section-main-subtitle {
+    margin-bottom: 40px;
+    color: #fff;
+    font-size: 22px;
+    text-align: center;
+}
+
+.section-main-button {
+    background-color: #8fbc8f;
+    border: none;
+    border-radius: 25px;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 12px 30px;
+    cursor: pointer;
+}
+
+/* Друга секція */
+.second-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    gap: 30px;
+}
+
+.second-section-img {
+    width: 500px;
+    max-width: 45%;
+    border: 5px solid #556b2f;
+    border-radius: 20px;
+}
+
+.second-section-info {
+    margin-left: 30px;
+    max-width: 600px;
+}
+
+.section-subtitle {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #8fbc8f;
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.section-title {
+    margin-top: 0;
+    margin-bottom: 40px;
+    color: #556b2f;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.second-section-text {
+    margin: 30px;
+    color: #666;
+    font-size: 18px;
+}
+
+.second-section-name {
+    color: #556b2f;
+    text-transform: capitalize;
+}
+
+.second-section-name2 {
+    color: #8fbc8f;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Третя секція */
+.third-section {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.third-section-books {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.third-section-book {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: 10px 20px;
+}
+
+.book-img {
+    height: 200px;
+}
+
+.book-title {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    color: #556b2f;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.book-author {
+    margin-top: 2px;
+    margin-bottom: 2px;
+    color: #666;
+}
+
+.book-price {
+    margin: 0;
+    color: #8fbc8f;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* Нижня секція */
+.footer {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #2f4f4f;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.footer-title {
+    color: #fff;
+    text-align: center;
+}
+
+.footer-text {
+    width: 600px;
+    max-width: 90%;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #8fbc8f;
+    font-size: 20px;
+}
+
+.footer-text-main {
+    color: #fff;
+}
+
+.footer-form {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.form-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 400px;
+    max-width: 85vw;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 0 10px;
+    background-color: #2f4f4f;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 8px;
+}
+
+.footer-button {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #8fbc8f;
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Для телефонів і планшетів */
+@media (max-width: 750px) {
+    .second-section {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+
+    .second-section-img {
+        max-width: 90%;
+        width: 500px;
+    }
+
+    .second-section-info {
+        margin-left: 0;
+  }
+  .section-main-title {
+        font-size: 38px;
+    }
+  .section-title {
+        font-size: 27px;
+    }
+}
