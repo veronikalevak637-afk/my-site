@@ -1,1 +1,11 @@
-
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="0; url=Book%20heaven/">
+    <title>Книжковий Рай</title>
+</head>
+<body>
+    <a href="Book%20heaven/">Перейти до Книжкового Раю</a>
+</body>
+</html>
